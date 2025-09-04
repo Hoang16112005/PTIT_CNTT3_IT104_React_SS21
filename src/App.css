@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@theme {
+  --color-ct-blue: #3b82f6; 
+  --color-ct-red: #ef4444;
+  --color-ct-green: #22c55e;
+  --color-ct-bh:  #0ea5e9;
+  --color-ct-ah: #0369a1
+  --color-ct-rgb: rgb(217, 70, 239)
+}
+
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
